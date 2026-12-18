@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Computed tomography and magnetic resonance imaging signs for distinguishing xanthogranulomatous cholecystitis from gallbladder cancer before operation: a systematic review and meta-analysis"
+authors:
+  - family-names: Feng
+    given-names: Lei
+  - family-names: Yao
+    given-names: Kui
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/yanshu411524/xgc-ct-mri-signs-sr-ma"
+url: "https://github.com/yanshu411524/xgc-ct-mri-signs-sr-ma"
+license: MIT
